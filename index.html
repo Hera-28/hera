@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hera Zeleke | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#home" class="logo">hera.dev</a>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#socials">Socials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <div class="avatar">
+            <img src="hera.jpg" alt="Hera Zeleke">
+        </div>
+
+        <h1>Hi, I'm Hera Zeleke</h1>
+        <p id="jobTitle">Software Engineering Student</p>
+        <p class="intro">
+            I am a Software Engineering student interested in web development,
+            programming, and creating useful digital solutions.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#skills" class="primary-button">Explore Skills</a>
+            <a href="#contact" class="secondary-button">Get In Touch</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <div class="section-heading">
+                <h2><i class="fa-solid fa-user"></i> About Me</h2>
+                <span>ABOUT</span>
+            </div>
+
+            <p>
+                Hello! I'm Hera Zeleke, a Software Engineering student
+                who enjoys learning programming and developing websites.
+                I am interested in technology, problem-solving, and
+                improving my skills through practice.
+            </p>
+
+            <p class="about-extra">
+                I enjoy exploring new ideas, learning different technologies,
+                and working on projects that help me grow as a developer.
+            </p>
+        </section>
+
+        <section id="skills">
+            <div class="section-heading">
+                <h2><i class="fa-solid fa-laptop-code"></i> Skills & Technologies</h2>
+                <span>MY SKILLS</span>
+            </div>
+
+            <div class="skill-buttons">
+                <button class="selected" data-filter="all">All Skills</button>
+                <button data-filter="languages">Languages</button>
+                <button data-filter="web">Web & Frameworks</button>
+                <button data-filter="tools">Tools & Concepts</button>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card" data-category="languages"><i class="fa-brands fa-java"></i> Java</div>
+                <div class="skill-card" data-category="languages"><i class="fa-solid fa-code"></i> C++</div>
+                <div class="skill-card" data-category="languages"><i class="fa-solid fa-bullseye"></i> Dart</div>
+                <div class="skill-card" data-category="languages"><i class="fa-solid fa-database"></i> SQL</div>
+                <div class="skill-card" data-category="web"><i class="fa-brands fa-html5"></i> HTML5 & CSS3</div>
+                <div class="skill-card" data-category="web"><i class="fa-brands fa-js"></i> JavaScript</div>
+                <div class="skill-card" data-category="web"><i class="fa-solid fa-mobile-screen-button"></i> Flutter</div>
+                <div class="skill-card" data-category="tools"><i class="fa-brands fa-git-alt"></i> Git & GitHub</div>
+                <div class="skill-card" data-category="tools"><i class="fa-solid fa-terminal"></i> VS Code</div>
+                <div class="skill-card" data-category="tools"><i class="fa-solid fa-shield-halved"></i> Web Security</div>
+                <div class="skill-card" data-category="tools"><i class="fa-solid fa-server"></i> Database Management</div>
+            </div>
+        </section>
+
+        <section id="socials">
+            <div class="section-heading">
+                <h2><i class="fa-solid fa-network-wired"></i> Connect With Me</h2>
+                <span>SOCIALS</span>
+            </div>
+
+            <div class="social-list">
+                <a href="https://www.linkedin.com/in/hera-zeleke-3b835b338"
+                   target="_blank" rel="noopener noreferrer" class="social-item">
+                    <span><i class="fa-brands fa-linkedin-in"></i> LinkedIn Profile</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="https://github.com/Hera-28"
+                   target="_blank" rel="noopener noreferrer" class="social-item">
+                    <span><i class="fa-brands fa-github"></i> GitHub Profile</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <div class="social-item email-item">
+                    <span><i class="fa-solid fa-envelope"></i> heraedu123@gmail.com</span>
+                    <button id="copyEmail" type="button" title="Copy email">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="section-heading">
+                <h2><i class="fa-solid fa-paper-plane"></i> Contact Me</h2>
+                <span>CONTACT</span>
+            </div>
+
+            <form id="contactForm">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" placeholder="Subject">
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" maxlength="500"
+                    placeholder="Write your message"></textarea>
+
+                <p class="counter">
+                    <span id="charCount">0</span>/500 characters
+                </p>
+
+                <button type="submit" class="send-button">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <button id="topButton" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div id="notice"></div>
+
+    <footer>
+        <p>© 2026 Hera Zeleke. All rights reserved.</p>
+        <p>Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
